@@ -22,7 +22,7 @@ An example has been provided below of how to create a trading file.
   "tradeCycle": 3,
   // (optional) The maximum amount of total trades that can happen before this trading post is disabled. 
   "maxTradesPerCycle": 1000,
-  // (optional) The unique ID of the bank this trading post should connect to. 
+  // (optional) The unique ID of the bank this trading post could connect to. 
   // Banks are defined within: github.com/sleepy-evelyn/SnR-Computer-Guild/blob/main/data/banking/banks.json
   "bank": "centralia",
   
