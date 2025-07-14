@@ -80,3 +80,9 @@ An example has been provided below of how to create a trading file.
     }
 }
 ```
+
+## Accessing log & warning files
+- Each Trading Post Computer has a `transactions.log` file which includes all the trades that have occurred in the past week.
+- To view this file simply type `edit transactions.log`. You can also type `transactions upload` which will provide a pastebin link for easier viewing which u can share
+- Old backups of the transaction files will also be included with the timestamped date. For e.g. `transactions-2025-01-23.log`
+- Warnings may be flagged on certain events such as a player reaching a trade limit on an item. These will be located in the `warnings.log` file. You can upload this file by typing `warnings upload`
