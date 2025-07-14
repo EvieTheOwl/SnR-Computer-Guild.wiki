@@ -48,9 +48,7 @@ An example has been provided below of how to create a trading file.
         "item": "minecraft:iron_ingot",
         "name": "Iron Ingot",
         "amount": 1,
-        "value": 12,
-        "variation": 12,
-        "chance": 0.15
+        "value": 12
     }
   ]
 }
