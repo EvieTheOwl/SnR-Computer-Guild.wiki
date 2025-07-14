@@ -56,9 +56,9 @@ An example has been provided below of how to create a trading file.
 }
 ```
 ## Nation Banks
-- Nation Banks are physical buildings that a nation builds that include a Blaze Banker with a minimum of 30 suns in at all times. (this may is subject to change).
+- Nation Banks are physical buildings that a nation builds that include a Blaze Banker with a minimum number of suns in at all times. (this may is subject to change).
 - To register a bank it must be added to the [data/banking/banks.json](https://github.com/sleepy-evelyn/SnR-Computer-Guild/blob/main/data/banking/banks.json) file. This file includes the position of the blaze banker which cannot change.
-- When trading posts are linked to banks by id they will provide better trade offers as long as the Blaze Banker has 30 suns in it's bank.
+- When trading posts are linked to banks by id they will provide better trade offers as long as a minimum number of suns are in it's bank.
 - **(optional)** Players can also opt to setup private banks. These will only be available to the Bank Owners Nation. For example if the owner of the Nations Bank is `Sleepy_Evelyn` only members of `GWPs` nation which is the `Woodland Racoon Federation` will be allowed to trade. Private banks aren't free and they till take funds out of the blaze banker on every new trade cycle.
 
 > Don't include any of the `// comments` in your actual file. They're only included to explain what each key represents.
