@@ -1,3 +1,5 @@
+**This is still a work in progress. The program is not yet fully complete**
+
 # Trading Posts & Banks
 - **This file is related to use of the `tradingPost.lua` program and some of the data contained within `data/banking`**
 - **Only Operators can use and setup this program**
