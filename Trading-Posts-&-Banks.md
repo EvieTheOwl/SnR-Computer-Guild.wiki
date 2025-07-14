@@ -1,4 +1,4 @@
-**This is still a work in progress. The program is not yet fully complete**
+**WARNING: This is still a work in progress. The program is not yet fully complete**
 
 # Trading Posts & Banks
 - **This file is related to use of the `tradingPost.lua` program and some of the data contained within `data/banking`**
