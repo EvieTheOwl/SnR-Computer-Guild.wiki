@@ -18,7 +18,7 @@ An example has been provided below of how to create a trading file.
 
 ```json5
 {
-  // The number of days it takes before a new set of random trades are provided
+  // The number of real life days it takes before a new set of random trades are provided
   "tradeCycle": 3,
   // (optional) The maximum amount of total trades that can happen before this trading post is disabled. 
   "maxTradesPerCycle": 1000,
