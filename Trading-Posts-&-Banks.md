@@ -10,7 +10,9 @@
 - **(optional)** You can link trading posts to Nation Banks by id, for example `centralia`. Banks must be defined in [this file](https://github.com/sleepy-evelyn/SnR-Computer-Guild/blob/main/data/banking/banks.json) and must at the very least have the location of the banks Blaze Banker which stores all the currency for that Nations Bank.
 
 ## Trading Post - JSON Format
-An example has been provided below of how to create a trading file. Don't include any of the `// comments` in your actual file. They're just included to explain what each property represents.
+An example has been provided below of how to create a trading file. 
+
+> Don't include any of the `// comments` in your actual file. They're only included to explain what each key represents.
 
 ```json5
 {
@@ -56,6 +58,8 @@ An example has been provided below of how to create a trading file. Don't includ
 - To register a bank it must be added to the [data/banking/banks.json](https://github.com/sleepy-evelyn/SnR-Computer-Guild/blob/main/data/banking/banks.json) file. This file includes the position of the blaze banker which cannot change.
 - When trading posts are linked to banks by id they will provide better trade offers as long as the Blaze Banker has 30 suns in it's bank.
 - **(optional)** Players can also opt to setup private banks. These will only be available to the Bank Owners Nation. For example if the owner of the Nations Bank is `Sleepy_Evelyn` only members of `GWPs` nation which is the `Woodland Racoon Federation` will be allowed to trade. Private banks aren't free and they till take funds out of the blaze banker on every new trade cycle.
+
+> Don't include any of the `// comments` in your actual file. They're only included to explain what each key represents.
 
 ```json5
 {
