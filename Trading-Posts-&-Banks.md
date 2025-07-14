@@ -5,7 +5,7 @@
 - **Only Operators can use and setup this program**
 
 ## How to setup a Trading Post
-- Place a 2x1 Monitor, player detector and chest directly next to a command computer
+- Place a 2x1 Monitor, player detector (Ducky Peripherals) and chest directly next to a command computer
 - Copy this line `wget https://raw.githubusercontent.com/sleepy-evelyn/SnR-Computer-Guild/refs/heads/main/programs/tradingPost.lua tradingPost.lua` and paste into the computer to download the program
 - Run the program by typing `tradingPost`
 - Provide it with a URL to a JSON file that includes all the information for the trading post. You can find an example [here](https://github.com/sleepy-evelyn/SnR-Computer-Guild/blob/main/data/banking/tradingPosts/_example.json)
